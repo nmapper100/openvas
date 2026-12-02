@@ -1,0 +1,150 @@
+
+sudo apt install gvm -y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+sudo gvm-setup
+sudo gvm-check-setup
+sudo -u _gvm gvmd --user=admin --new-password=admin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+docker --version || (sudo apt update && sudo apt install -y docker.io && sudo systemctl enable --now docker)
+docker run --rm -d --name juice -p 3000:3000 bkimminich/juice-shop
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+http://127.0.0.1:3000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Menu → Scans → Tasks → click New Task (➕).
+
+In the New Task form:
+
+Name: JuiceShop-Local
+Target: click the small + (Create New Target)
+Target Name: JuiceShop-127.0.0.1
+Hosts: 127.0.0.1
+Port List: choose HTTP or Default (All TCP) — or create a custom port list with 3000/tcp if you want to limit to port 3000.
+Click Save Target.
+Scan Config: choose Full and fast
+Credentials: leave blank for an unauthenticated demo
+Click Save Task.
+
+Back in Scans → Tasks, find JuiceShop-Local and click Start (▶).
